@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BizAppAsia | The Architectural Authority in Corporate Tech</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#001f3f",
+                        "on-secondary-fixed": "#00210c",
+                        "on-tertiary-fixed": "#351002",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#66dd8b",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#000613",
+                        "surface-container": "#eceef0",
+                        "secondary-container": "#83fba5",
+                        "inverse-surface": "#2d3133",
+                        "tertiary-fixed": "#ffdbce",
+                        "surface-container-high": "#e6e8ea",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#391303",
+                        "on-surface": "#191c1e",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e0e3e5",
+                        "secondary": "#006d36",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#6f88ad",
+                        "on-background": "#191c1e",
+                        "primary-fixed-dim": "#afc8f0",
+                        "on-surface-variant": "#43474e",
+                        "surface-container-low": "#f2f4f6",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#2f486a",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#476083",
+                        "background": "#f7f9fb",
+                        "outline": "#74777f",
+                        "secondary-fixed": "#83fba5",
+                        "tertiary": "#110200",
+                        "primary-fixed": "#d4e3ff",
+                        "on-tertiary-fixed-variant": "#6b3a25",
+                        "on-secondary-fixed-variant": "#005227",
+                        "on-secondary-container": "#00743a",
+                        "inverse-on-surface": "#eff1f3",
+                        "inverse-primary": "#afc8f0",
+                        "surface-container-highest": "#e0e3e5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001c3a",
+                        "outline-variant": "#c4c6cf",
+                        "on-tertiary-container": "#b5785f",
+                        "surface": "#f7f9fb",
+                        "surface-dim": "#d8dadc",
+                        "tertiary-fixed-dim": "#fdb69a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface antialiased">
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 left-0 right-0 z-50 bg-[#f7f9fb]/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,31,63,0.04)]">
+        <div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+            <div class="text-2xl font-black tracking-tight text-[#001f3f]">BizAppAsia</div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-[#001f3f]/70 font-medium hover:text-[#006d36] transition-colors duration-300"
+                    href="#">Driver Services</a>
+                <a class="text-[#001f3f]/70 font-medium hover:text-[#006d36] transition-colors duration-300" href="#">AI
+                    OCR</a>
+                <a class="text-[#001f3f]/70 font-medium hover:text-[#006d36] transition-colors duration-300"
+                    href="#">Solutions</a>
+                <a class="text-[#001f3f]/70 font-medium hover:text-[#006d36] transition-colors duration-300"
+                    href="#">Pricing</a>
+            </nav>
+            <!--
+            <div class="flex items-center gap-4">
+                <button
+                    class="text-[#001f3f]/70 font-medium hover:text-[#006d36] transition-all scale-95 active:opacity-80">Log
+                    In</button>
+                <button
+                    class="bg-primary-container text-on-primary px-6 py-2.5 rounded-xl font-bold transition-all scale-95 active:opacity-80">Get
+                    Started</button>
+            </div>
+            -->
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover"
+                    data-alt="Modern high-rise corporate office building with glass facade reflecting a clear blue sky at sunrise with soft golden light"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl7oYw-IT6M4e2Xzjx3C7Plb08-u48UeEqyD8gXuR4s5zvcQZ1__qVJ9vMNu2RZAGHEWndnVWwIAKkNbUlGKpqGfWwIFIE0qfEboviXc_dMLxaFoZkCAFtmySfq4j3rYRltlXMbFt5nA-blU8x4SzZkil-UJfmqIvU5Mhfy0PwC0A2DTlLVI4UtQk7k32iNXhUJ36Gw4VbBKVyF28dqD9QG0QGnjV4hwQGBKigvVaSyQPiqLtT8YnyXFcvz3gvlsSP09PWTLVk9g" />
+                <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-transparent"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+                <div class="max-w-2xl">
+                    <h1
+                        class="text-6xl md:text-7xl font-extrabold text-primary-container leading-tight tracking-tight mb-6">
+                        Your All-in-One <br /><span class="text-secondary">Corporate Logistics</span> Partner
+                    </h1>
+                    <p class="text-xl text-on-surface-variant mb-10 leading-relaxed font-medium">
+                        Streamlining driver services and AI-powered document processing for the modern enterprise in the
+                        Asia-Pacific region.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button
+                            class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-bold shadow-lg flex items-center justify-center gap-2 group transition-all hover:scale-[1.02]">
+                            Professional Driver Services
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                        <button
+                            class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-surface-container-high transition-all">
+                            Explore AI OCR App
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Driver Solutions Section -->
+        <section class="py-24 bg-surface-container-low">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                    <div class="max-w-xl">
+                        <span class="text-secondary font-bold tracking-widest text-sm uppercase mb-2 block">Logistic
+                            Excellence</span>
+                        <h2 class="text-4xl md:text-5xl font-bold text-primary-container">Our Flexible Driver Solutions
+                        </h2>
+                    </div>
+                    <p class="text-on-surface-variant max-w-xs text-sm leading-relaxed">
+                        Tailored mobility solutions designed to scale with your business requirements across major Asian
+                        financial hubs.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-surface-container-lowest p-8 rounded-xl transition-all hover:shadow-[0_20px_50px_rgba(0,31,63,0.06)] group">
+                        <div class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center mb-8">
+                            <span class="material-symbols-outlined text-on-secondary-container">calendar_today</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary-container mb-2">Full-time Drivers</h3>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-3 text-on-surface-variant">
+                                <span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Dedicated executive driver
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface-variant">
+                                <span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                24/7 priority support
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface-variant">
+                                <span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Maintenance included
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface-variant"><span
+                                    class="material-symbols-outlined text-secondary text-sm">check_circle</span>Uniformed
+                                &amp; professional attire</li>
+                            <li class="flex items-center gap-3 text-on-surface-variant"><span
+                                    class="material-symbols-outlined text-secondary text-sm">check_circle</span>Route
+                                optimization &amp; traffic management</li>
+                        </ul>
+                        <button
+                            class="w-full py-4 bg-primary-container text-on-primary rounded-lg font-bold hover:bg-secondary transition-all flex items-center justify-center gap-2 group/btn">Enquire
+                            Now <span
+                                class="material-symbols-outlined text-lg group-hover/btn:translate-x-1 transition-transform">arrow_right_alt</span></button>
+                    </div>
+                    <!-- Card 2 (Featured) -->
+                    <div class="bg-primary-container p-8 rounded-xl shadow-2xl relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 p-4">
+                            <span
+                                class="bg-secondary-container text-on-secondary-container text-xs font-bold px-3 py-1 rounded-full">MOST
+                                POPULAR</span>
+                        </div>
+                        <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-8">
+                            <span class="material-symbols-outlined text-on-secondary"
+                                style="font-variation-settings: 'FILL' 1;">work</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Freelance Drivers</h3>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-3 text-on-primary-container">
+                                <span class="material-symbols-outlined text-secondary-fixed text-sm">check_circle</span>
+                                On-demand availability
+                            </li>
+                            <li class="flex items-center gap-3 text-on-primary-container">
+                                <span class="material-symbols-outlined text-secondary-fixed text-sm">check_circle</span>
+                                Verified professional background
+                            </li>
+                            <li class="flex items-center gap-3 text-on-primary-container">
+                                <span class="material-symbols-outlined text-secondary-fixed text-sm">check_circle</span>
+                                Flexible hourly booking
+                            </li>
+                            <li class="flex items-center gap-3 text-on-primary-container"><span
+                                    class="material-symbols-outlined text-secondary-fixed text-sm">check_circle</span>Multilingual
+                                support staff</li>
+                            <li class="flex items-center gap-3 text-on-primary-container"><span
+                                    class="material-symbols-outlined text-secondary-fixed text-sm">check_circle</span>Secure
+                                cashless corporate billing</li>
+                        </ul>
+                        <button
+                            class="w-full py-4 bg-secondary text-on-secondary rounded-lg font-bold hover:bg-white hover:text-secondary transition-all flex items-center justify-center gap-2 group/btn">Enquire
+                            Now <span
+                                class="material-symbols-outlined text-lg group-hover/btn:translate-x-1 transition-transform">arrow_right_alt</span></button>
+                    </div>
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-surface-container-lowest p-8 rounded-xl transition-all hover:shadow-[0_20px_50px_rgba(0,31,63,0.06)] group">
+                        <div class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center mb-8">
+                            <span class="material-symbols-outlined text-on-secondary-container">schedule</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary-container mb-2">Hourly Drivers</h3>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-center gap-3 text-on-surface-variant">
+                                <span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Standard fleet access
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface-variant">
+                                <span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Automated billing system
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface-variant">
+                                <span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+                                Real-time tracking
+                            </li>
+                            <li class="flex items-center gap-3 text-on-surface-variant"><span
+                                    class="material-symbols-outlined text-secondary text-sm">check_circle</span>Ideal
+                                for ad-hoc corporate events</li>
+                            <li class="flex items-center gap-3 text-on-surface-variant"><span
+                                    class="material-symbols-outlined text-secondary text-sm">check_circle</span>Instant
+                                booking via corporate portal</li>
+                        </ul>
+                        <button
+                            class="w-full py-4 bg-primary-container text-on-primary rounded-lg font-bold hover:bg-secondary transition-all flex items-center justify-center gap-2 group/btn">Enquire
+                            Now <span
+                                class="material-symbols-outlined text-lg group-hover/btn:translate-x-1 transition-transform">arrow_right_alt</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- AI OCR Section -->
+        <section class="py-24 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2">
+                        <span class="text-secondary font-bold tracking-widest text-sm uppercase mb-4 block">Smart
+                            Automation</span>
+                        <h2 class="text-4xl md:text-5xl font-extrabold text-primary-container mb-8 leading-tight">AI
+                            OCR: Receipt Scanning Made Simple</h2>
+                        <p class="text-lg text-on-surface-variant mb-8 leading-relaxed">
+                            Our proprietary AI technology extracts critical data from physical receipts in milliseconds.
+                            Reduce manual entry errors and speed up your reimbursement cycles with 99.9% accuracy.
+                        </p>
+                        <div class="space-y-6">
+                            <div class="flex gap-4 p-4 rounded-xl hover:bg-surface-container transition-colors">
+                                <div
+                                    class="bg-secondary-container w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+                                    <span class="material-symbols-outlined text-on-secondary-container">bolt</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary-container">Instant Processing</h4>
+                                    <p class="text-sm text-on-surface-variant">Real-time extraction as soon as the
+                                        shutter clicks.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-4 rounded-xl hover:bg-surface-container transition-colors">
+                                <div
+                                    class="bg-secondary-container w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+                                    <span class="material-symbols-outlined text-on-secondary-container">security</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary-container">Enterprise Security</h4>
+                                    <p class="text-sm text-on-surface-variant">Bank-grade encryption for all your
+                                        corporate financial data.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 relative">
+                        <!-- UI Preview Mockup -->
+                        <div
+                            class="bg-surface-container-low p-8 rounded-3xl shadow-2xl border-8 border-primary-container/5 relative z-10 flex flex-col md:flex-row gap-8">
+                            <!-- Left: Receipt Scan -->
+                            <div class="md:w-1/2 bg-white rounded-xl p-4 shadow-sm relative overflow-hidden h-[450px]">
+                                <div class="absolute inset-0 bg-secondary/10 flex items-center justify-center">
+                                    <div
+                                        class="w-full h-1 bg-secondary absolute top-1/3 shadow-[0_0_15px_#006d36] z-10">
+                                    </div>
+                                    <img class="w-full h-full object-cover opacity-80"
+                                        data-alt="Close-up photo of a clean white paper restaurant receipt with black text on a light wooden surface"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJTFrkatSfPKbiPcsImB_q7SygkRT79phUgVwC6w-uf2YbxUbaXjx9IKz82c7sp_qMiO9MuoXCUj5xueVFnpDvW2Ez8i3CwuHgRaMbS_JEhsLVmMi2RHfNUjqD4tUCCLPFvSIuWa7PDNYqDYwMfAr0R5_VjXBLFtMjv2PR6gDEKXVXgdUvLBOfFQgYRThKDUcIz_tZXdc-DiuBUU3NTPI-AJCcHcaOTbbWgPqjLlJRkksV3mBPXOMxFZ1NpjwAIwqPwoJChspwGQ" />
+                                </div>
+                                <div
+                                    class="absolute bottom-4 left-4 right-4 bg-white/95 p-3 text-[11px] rounded shadow-lg border border-secondary/20 z-20">
+                                    <div
+                                        class="font-bold text-center border-b border-dashed mb-2 text-primary-container">
+                                        REAL-TIME EXTRACTION</div>
+                                    <div class="flex justify-between mb-1"><span>STATUS</span> <span
+                                            class="text-secondary font-bold">READY</span></div>
+                                    <div class="flex justify-between"><span>ACCURACY</span> <span
+                                            class="text-secondary font-bold">99.9%</span></div>
+                                </div>
+                            </div>
+                            <!-- Right: Mobile Web App Container -->
+                            <div
+                                class="md:w-1/2 bg-surface-container-lowest border border-outline-variant rounded-2xl overflow-hidden shadow-inner flex flex-col h-[450px]">
+                                <!-- Browser Header -->
+                                <div
+                                    class="bg-surface-container-high px-4 py-2 flex items-center gap-2 border-b border-outline-variant">
+                                    <div class="flex gap-1">
+                                        <div class="w-1.5 h-1.5 rounded-full bg-error/40"></div>
+                                        <div class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></div>
+                                        <div class="w-1.5 h-1.5 rounded-full bg-secondary-fixed-dim"></div>
+                                    </div>
+                                    <div
+                                        class="bg-surface-container-lowest rounded-md px-2 py-0.5 text-[9px] text-on-surface-variant flex-1 text-center truncate">
+                                        bizappasia.com/portal/expenses
+                                    </div>
+                                </div>
+                                <!-- App Content -->
+                                <div class="flex-1 overflow-y-auto p-3 space-y-3 bg-surface-bright">
+                                    <div class="flex justify-between items-center px-1 mb-2">
+                                        <span class="text-xs font-bold text-primary-container">Recent
+                                            Transactions</span>
+                                        <span
+                                            class="material-symbols-outlined text-sm text-primary-container">filter_list</span>
+                                    </div>
+                                    <!-- Transaction Card: Fore -->
+                                    <div
+                                        class="bg-white p-3 rounded-xl border border-surface-container shadow-sm hover:border-secondary transition-colors">
+                                        <div class="flex justify-between items-start mb-2">
+                                            <div>
+                                                <h5 class="text-sm font-bold text-primary-container">Fore Coffee</h5>
+                                                <p class="text-[10px] text-on-surface-variant font-medium">Nov 18, 2023
+                                                </p>
+                                            </div>
+                                            <span class="text-xs font-black text-primary-container">$12.50</span>
+                                        </div>
+                                        <div
+                                            class="inline-flex items-center gap-1 bg-secondary/10 px-2 py-0.5 rounded-full">
+                                            <span class="material-symbols-outlined text-[10px] text-secondary"
+                                                style="font-variation-settings: 'FILL' 1">verified</span>
+                                            <span class="text-[9px] font-bold text-secondary">AI Confidence 90%</span>
+                                        </div>
+                                    </div>
+                                    <!-- Transaction Card: Bluebird -->
+                                    <div
+                                        class="bg-white p-3 rounded-xl border border-surface-container shadow-sm hover:border-secondary transition-colors">
+                                        <div class="flex justify-between items-start mb-2">
+                                            <div>
+                                                <h5 class="text-sm font-bold text-primary-container">Bluebird Taxi</h5>
+                                                <p class="text-[10px] text-on-surface-variant font-medium">Nov 17, 2023
+                                                </p>
+                                            </div>
+                                            <span class="text-xs font-black text-primary-container">$34.20</span>
+                                        </div>
+                                        <div
+                                            class="inline-flex items-center gap-1 bg-secondary/10 px-2 py-0.5 rounded-full">
+                                            <span class="material-symbols-outlined text-[10px] text-secondary"
+                                                style="font-variation-settings: 'FILL' 1">verified</span>
+                                            <span class="text-[9px] font-bold text-secondary">AI Confidence 90%</span>
+                                        </div>
+                                    </div>
+                                    <!-- Transaction Card: Gocar -->
+                                    <div
+                                        class="bg-white p-3 rounded-xl border border-surface-container shadow-sm hover:border-secondary transition-colors">
+                                        <div class="flex justify-between items-start mb-2">
+                                            <div>
+                                                <h5 class="text-sm font-bold text-primary-container">Gocar Ride</h5>
+                                                <p class="text-[10px] text-on-surface-variant font-medium">Nov 16, 2023
+                                                </p>
+                                            </div>
+                                            <span class="text-xs font-black text-primary-container">$22.15</span>
+                                        </div>
+                                        <div
+                                            class="inline-flex items-center gap-1 bg-secondary/10 px-2 py-0.5 rounded-full">
+                                            <span class="material-symbols-outlined text-[10px] text-secondary"
+                                                style="font-variation-settings: 'FILL' 1">verified</span>
+                                            <span class="text-[9px] font-bold text-secondary">AI Confidence 90%</span>
+                                        </div>
+                                    </div>
+                                    <!-- Transaction Card: Starbucks -->
+                                    <div
+                                        class="bg-white p-3 rounded-xl border border-surface-container shadow-sm hover:border-secondary transition-colors">
+                                        <div class="flex justify-between items-start mb-2">
+                                            <div>
+                                                <h5 class="text-sm font-bold text-primary-container">Starbucks</h5>
+                                                <p class="text-[10px] text-on-surface-variant font-medium">Nov 15, 2023
+                                                </p>
+                                            </div>
+                                            <span class="text-xs font-black text-primary-container">$8.90</span>
+                                        </div>
+                                        <div
+                                            class="inline-flex items-center gap-1 bg-secondary/10 px-2 py-0.5 rounded-full">
+                                            <span class="material-symbols-outlined text-[10px] text-secondary"
+                                                style="font-variation-settings: 'FILL' 1">verified</span>
+                                            <span class="text-[9px] font-bold text-secondary">AI Confidence 90%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- App Navbar -->
+                                <div
+                                    class="bg-white px-6 py-2 border-t border-surface-container flex justify-between items-center shrink-0">
+                                    <span class="material-symbols-outlined text-secondary"
+                                        style="font-variation-settings: 'FILL' 1">home</span>
+                                    <span
+                                        class="material-symbols-outlined text-on-surface-variant">account_balance_wallet</span>
+                                    <div
+                                        class="w-8 h-8 bg-primary-container rounded-full flex items-center justify-center -mt-6 border-4 border-surface-bright shadow-lg">
+                                        <span class="material-symbols-outlined text-white text-sm">add</span>
+                                    </div>
+                                    <span class="material-symbols-outlined text-on-surface-variant">description</span>
+                                    <span class="material-symbols-outlined text-on-surface-variant">person</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Backdrop decorative element -->
+                        <div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary/5 rounded-full blur-3xl"></div>
+                        <div
+                            class="absolute -bottom-10 -left-10 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="py-20 bg-primary-container relative overflow-hidden">
+            <div
+                class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_#006d36_0%,_transparent_40%)] opacity-20">
+            </div>
+            <div class="max-w-4xl mx-auto px-8 text-center relative z-10">
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Ready to elevate your corporate operations?
+                </h2>
+                <p class="text-on-primary-container text-lg mb-10">Join over 500+ leading Asian enterprises who trust
+                    BizAppAsia for their logistics and data needs.</p>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <button
+                        class="bg-secondary text-on-secondary px-10 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-all">Start
+                        Free Trial</button>
+                    <button
+                        class="border border-on-primary-container text-on-primary-container px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition-all">Contact
+                        Sales</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#001f3f] dark:bg-[#000613] py-10 px-12">
+        <div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto gap-6">
+            <div class="flex flex-col gap-2">
+                <div class="text-lg font-bold text-white">BizAppAsia</div>
+                <div class="font-inter text-sm tracking-wide text-slate-400">© 2024 BizAppAsia. The Architectural
+                    Authority in Corporate Tech.</div>
+            </div>
+            <nav class="flex flex-wrap justify-center gap-8">
+                <a class="font-inter text-sm tracking-wide text-slate-400 hover:text-white transition-opacity"
+                    href="#">Privacy Policy</a>
+                <a class="font-inter text-sm tracking-wide text-slate-400 hover:text-white transition-opacity"
+                    href="#">Terms of Service</a>
+                <a class="font-inter text-sm tracking-wide text-slate-400 hover:text-white transition-opacity"
+                    href="#">Regional Support</a>
+                <a class="font-inter text-sm tracking-wide text-slate-400 hover:text-white transition-opacity"
+                    href="#">API Documentation</a>
+            </nav>
+            <div class="flex gap-4">
+                <span
+                    class="material-symbols-outlined text-secondary-fixed opacity-100 hover:opacity-80 cursor-pointer">language</span>
+                <span
+                    class="material-symbols-outlined text-secondary-fixed opacity-100 hover:opacity-80 cursor-pointer">headset_mic</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
